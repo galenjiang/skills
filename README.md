@@ -1,2 +1,2 @@
 # skills
-private custom skills
+private custom AGENTS.md and skills
